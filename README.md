@@ -125,6 +125,7 @@ find me on:
 
 # Some of my small projects on GitHub
 
+- [advent-of-code-2026](https://github.com/alros/advent-of-code-2026): proving that AI can be used to tackle even difficult coding challenges in the hardest programming languages.
 - [awesome-remote-jobs](https://github.com/alros/awesome-remote-jobs): list of job boards focused on software engineering and remote jobs.
 - [blender-retopology](https://github.com/alros/blender-retopology): utility for Blender 5.3 that automatically retopologizes a mesh into quads.
 - [cv-lint](https://github.com/alros/cv-lint): a command-line tool that reads a CV PDF the way CV-screening systems (ATS parsers) do and reports any text a parser will misread.
